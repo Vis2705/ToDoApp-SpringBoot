@@ -1,5 +1,5 @@
-package com.spring.helloworld;
-import com.spring.helloworld.models.ToDo;
+package com.spring.todo;
+import com.spring.todo.models.ToDo;
 import java.util.*;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

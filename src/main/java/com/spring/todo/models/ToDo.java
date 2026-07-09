@@ -1,4 +1,4 @@
-package com.spring.helloworld.models;
+package com.spring.todo.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

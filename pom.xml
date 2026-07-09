@@ -14,7 +14,7 @@
     </parent>
 
     <groupId>com.spring</groupId>
-    <artifactId>HelloWorld</artifactId>
+    <artifactId>ToDo</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>HelloWorld</name>
     <description>Hello World Spring Boot Project</description>

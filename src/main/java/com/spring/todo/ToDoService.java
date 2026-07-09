@@ -1,6 +1,6 @@
-package com.spring.helloworld;
+package com.spring.todo;
 import java.util.*;
-import com.spring.helloworld.models.ToDo;
+import com.spring.todo.models.ToDo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

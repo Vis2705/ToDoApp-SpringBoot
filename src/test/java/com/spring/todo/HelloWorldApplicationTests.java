@@ -1,4 +1,4 @@
-package com.spring.helloworld;
+package com.spring.todo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
